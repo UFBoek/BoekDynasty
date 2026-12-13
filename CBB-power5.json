@@ -1134,7 +1134,7 @@
             "conferencePrestige": 82,
             "name": "Pac-12",
             "requiredConferenceGames": 16,
-            "tier": "Non-Power",
+            "tier": "Power",
             "teams": [
                 {
                     "abbreviation": "BSU",
